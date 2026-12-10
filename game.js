@@ -137,7 +137,7 @@
     var k = clamp((py - top) / (bottom - top), 0, 1);
     return {
       x: clamp(px, KB.x0, KB.x1),
-      y: lerp(KB.y1, KB.y0, k)
+      y: lerp(KB.y0, KB.y1, k)
     };
   }
   function onPointer(e) {
